@@ -19,3 +19,6 @@ TimeDuration이 Disappear 할 때 Info 뷰 까지 처리하도록 작업을 하�
 
 TimeDuration의 완료버튼을 눌렀을 때와 뒤로가기 버튼을 눌렀을 때를 구분하기 위해
 TimeDuration이 가지고 있는 finishDelegate를 상속한 DailyFinishDelegate를 만들어 완전종료, 종료를 구분해서 메서드를 작성해서 해결했다.
+
+# 뷰 조작중에는 타이머가 작동하지 않는 문제
+RunLoop
